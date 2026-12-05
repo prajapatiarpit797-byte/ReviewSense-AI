@@ -1,0 +1,14 @@
+ANN Test Accuracy: 79.3333351612091%
+
+              precision    recall  f1-score   support
+
+    Negative       0.81      0.76      0.79       300
+    Positive       0.78      0.82      0.80       300
+
+    accuracy                           0.79       600
+   macro avg       0.79      0.79      0.79       600
+weighted avg       0.79      0.79      0.79       600
+
+Confusion Matrix:
+[[229  71]
+ [ 53 247]]
