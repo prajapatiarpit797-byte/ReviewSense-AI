@@ -385,7 +385,7 @@ elif page == "Model Performance":
 
     st.subheader("Incorrect Prediction Analysis")
 
-    wrong_file = "reports/misclassified_reviews.csv"
+    wrong_file = BASE_DIR/"misclassified_reviews.csv"
 
     if os.path.exists(wrong_file):
         wrong_df = pd.read_csv(wrong_file)
