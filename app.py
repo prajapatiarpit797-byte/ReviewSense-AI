@@ -68,7 +68,6 @@ page = st.sidebar.radio(
         "About Model"
     ]
 )
-
 st.sidebar.divider()
 st.sidebar.caption("Powered by TensorFlow ANN")
 
