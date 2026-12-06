@@ -24,7 +24,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 MODEL_PATH = BASE_DIR / "models" / "sentiment_model.keras"
 VECTORIZER_PATH = BASE_DIR / "models" / "tfidf_vectorizer.pkl"
-DATA_PATH = BASE_DIR / "data" / "reviews.csv"
+DATA_PATH = BASE_DIR / "reviews.csv"
 
 # --------------------------------
 # LOAD MODEL
